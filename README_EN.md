@@ -82,6 +82,10 @@ Each style mirrors the actual production typography of world-class brands (**not
 
 ## 🚀 Quick Start
 
+**Try online** (no repo clone, Python/Node setup, or ~600 MB Chrome download): [generate an editable deck from your topic or document online](https://socialistic.ai/en/skill/ppt-agent-skill-843335?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink) through the 6-step interview and export workflow.
+
+[![Try PPT Agent · Presentation Design Assistant on Socialistic](https://socialistic.ai/api/embed/ppt-agent-skill-843335?lang=en)](https://socialistic.ai/en/skill/ppt-agent-skill-843335?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=badge)
+
 **Install**: clone the repo into Claude Code's skills directory, then start a new session.
 
 ```bash
