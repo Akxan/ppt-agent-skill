@@ -61,6 +61,25 @@
   .header .stats {
     display: flex; gap: 48px; margin-top: 32px;
   }
+  .header .cta-row {
+    display: flex; align-items: center; gap: 16px; margin-top: 28px; flex-wrap: wrap;
+  }
+  .header .cta-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 18px; border-radius: 8px;
+    background: rgba(34,211,238,0.12);
+    border: 1px solid rgba(34,211,238,0.45);
+    color: #22D3EE; font-size: 13px; font-weight: 600;
+    text-decoration: none; letter-spacing: -0.01em;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .header .cta-btn:hover {
+    background: rgba(34,211,238,0.2);
+    border-color: #22D3EE;
+  }
+  .header .cta-note {
+    font-size: 12px; color: rgba(255,255,255,0.5);
+  }
   .header .stat .num {
     font-family: 'Inter Tight', sans-serif;
     font-size: 32px; font-weight: 700;
@@ -199,6 +218,10 @@
       <div class="stat"><div class="num">26</div><div class="l">STYLES</div></div>
       <div class="stat"><div class="num">5</div><div class="l">CATEGORIES</div></div>
       <div class="stat"><div class="num">18</div><div class="l">CHART TYPES</div></div>
+    </div>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://socialistic.ai/zh/skill/ppt-agent-skill-843335?utm_source=github&utm_medium=host_page&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink" target="_blank" rel="noopener">挑好风格后，直接在线生成演示文稿 ↗</a>
+      <span class="cta-note">免本地配置与 Chrome 下载，支持上传资料走完 6 步流程并导出 HTML / PPTX</span>
     </div>
   </header>
 
