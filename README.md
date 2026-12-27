@@ -82,6 +82,10 @@
 
 ## 🚀 快速开始
 
+**在线试用**（免克隆仓库、免装 Python/Node 与约 600 MB Chrome）：[上传主题或汇报文档在线生成可编辑 PPT](https://socialistic.ai/zh/skill/ppt-agent-skill-843335?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink)，按 Step 1 调研提问直接跑完 6 步流程。
+
+[![Try PPT Agent · 演示文稿设计助手 on Socialistic](https://socialistic.ai/api/embed/ppt-agent-skill-843335?lang=zh)](https://socialistic.ai/zh/skill/ppt-agent-skill-843335?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=badge)
+
 **安装**：把仓库克隆到 Claude Code 的 skills 目录，然后新开一个会话。
 
 ```bash
